@@ -5,7 +5,7 @@ GitHub Pages, Cloudflare Pages, Netlify or Firebase Hosting.
 
 | File | What it is |
 |---|---|
-| `index.html` | Home page: Pocket Puzzles: Offline Games and its fourteen games |
+| `index.html` | Home page: Pocket Puzzles: Offline Games and its twenty-one games |
 | `privacy.html` | Privacy policy (linked from the Play Store listing and from the app's Settings) |
 | `terms.html` | Terms of service (the same text as the company site's `pixelwin-labs-site/terms.html`; change both together) |
 | `support.html` | Support address and common questions |
